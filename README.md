@@ -1,7 +1,7 @@
 ## Hi!
 
-I’m Max, a junior from the UK, currently at UNC Chapel Hill on a year abroad from Lancaster University, studying CS. My main interests are machine learning, systems, and robotics.
+Hi! My name is Max. I'm a junior from the UK, currently at UNC Chapel Hill studying CS on a year abroad. My main interests are infrastructure, backend systems, distributed systems, and applied ML.
 
-This semester I’m taking formal languages, computer organization, and robotics. Outside of class, I’m planning to build a robot arm to get into vision-language-action (VLA) robotics.
+Lately I’ve been learning Go to get more comfortable with the language most infrastructure and distributed systems teams rely on. To get some real practice with it, I built gload, a small concurrent HTTP load generator that measures throughput, status codes, and p50/p95/p99 latencies.
 
 In my free time I write horror stories, play a lot of competitive video games, and mess around with electronics and computer parts.
